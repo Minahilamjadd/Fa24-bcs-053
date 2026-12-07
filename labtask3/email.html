@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 3 - Email Validation</title>
+  <style>
+  body { font-family: Arial, sans-serif; max-width: 420px; margin: 60px auto; padding: 0 16px; }
+  h1 { font-size: 1.3rem; }
+  button { font-size: 1.2rem; width: 40px; height: 40px; cursor: pointer; }
+  input { font-size: 1rem; padding: 8px; width: 100%; box-sizing: border-box; }
+</style>
+  <style>
+    #msg { margin-top: 8px; font-size: .95rem; min-height: 1.2em; }
+    .ok { color: #1a7f37; }
+    .bad { color: #c62828; }
+    input.ok { border: 2px solid #1a7f37; }
+    input.bad { border: 2px solid #c62828; }
+  </style>
+</head>
+<body>
+  <h1>Drill 3: Email Validation</h1>
+  <label for="email">Email</label>
+  <input id="email" type="text" placeholder="name@example.com" autocomplete="off">
+  <div id="msg"></div>
+
+  <script>
+    const emailEl = document.getElementById('email');
+    const msgEl = document.getElementById('msg');
+    const pattern = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
+
+    emailEl.addEventListener('input', () => {
+      const value = emailEl.value.trim();
+      if (value === '') {                       // nothing typed: no message
+        msgEl.textContent = '';
+        emailEl.className = '';
+      } else if (pattern.test(value)) {
+        msgEl.textContent = '✔ Valid email';
+        msgEl.className = 'ok';
+        emailEl.className = 'ok';
+      } else {
+        msgEl.textContent = '✖ Enter a valid email, e.g. name@example.com';
+        msgEl.className = 'bad';
+        emailEl.className = 'bad';
+      }
+    });
+  </script>
+</body>
+</html>
