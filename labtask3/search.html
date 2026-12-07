@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 3 - Live Search</title>
+  <style>
+  body { font-family: Arial, sans-serif; max-width: 420px; margin: 60px auto; padding: 0 16px; }
+  h1 { font-size: 1.3rem; }
+  button { font-size: 1.2rem; width: 40px; height: 40px; cursor: pointer; }
+  input { font-size: 1rem; padding: 8px; width: 100%; box-sizing: border-box; }
+</style>
+  <style>
+    ul { padding-left: 20px; }
+    li { padding: 4px 0; }
+    #none { color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>Drill 2: Live Search</h1>
+  <input id="search" type="text" placeholder="Search products..." autocomplete="off">
+  <ul id="list"></ul>
+  <p id="none" hidden>No products found.</p>
+
+  <script>
+    const products = [
+      'Polo Shirt', 'Graphic T-Shirt', 'Oxford Shirt', 'Bomber Jacket', 'Straight Jeans',
+      'Wide Trousers', 'Knit Sweater', 'Zip Hoodie', 'Leather Belt', 'Aviator Sunglasses'
+    ];
+
+    const searchEl = document.getElementById('search');
+    const listEl = document.getElementById('list');
+    const noneEl = document.getElementById('none');
+
+    function render(term) {
+      const matches = products.filter((name) => name.toLowerCase().includes(term.toLowerCase().trim()));
+      listEl.innerHTML = matches.map((name) => '<li>' + name + '</li>').join('');
+      noneEl.hidden = matches.length > 0;
+    }
+
+    searchEl.addEventListener('input', () => render(searchEl.value));
+
+    render('');   // show all 10 at the start
+  </script>
+</body>
+</html>

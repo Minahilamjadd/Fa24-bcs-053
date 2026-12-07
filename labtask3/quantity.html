@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 3 - Quantity Stepper</title>
+  <style>
+  body { font-family: Arial, sans-serif; max-width: 420px; margin: 60px auto; padding: 0 16px; }
+  h1 { font-size: 1.3rem; }
+  button { font-size: 1.2rem; width: 40px; height: 40px; cursor: pointer; }
+  input { font-size: 1rem; padding: 8px; width: 100%; box-sizing: border-box; }
+</style>
+  <style>
+    .stepper { display: flex; align-items: center; gap: 16px; }
+    #qty { font-size: 1.5rem; min-width: 40px; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>Drill 1: Quantity Stepper</h1>
+  <div class="stepper">
+    <button id="minus" type="button" aria-label="Decrease">-</button>
+    <span id="qty">1</span>
+    <button id="plus" type="button" aria-label="Increase">+</button>
+  </div>
+
+  <script>
+    const qtyEl = document.getElementById('qty');
+    const minus = document.getElementById('minus');
+    const plus = document.getElementById('plus');
+    let qty = 1;
+
+    function show() {
+      qtyEl.textContent = qty;
+      minus.disabled = qty === 1;   // can't go below 1
+    }
+
+    plus.addEventListener('click', () => { qty++; show(); });
+    minus.addEventListener('click', () => { if (qty > 1) qty--; show(); });
+
+    show();
+  </script>
+</body>
+</html>
