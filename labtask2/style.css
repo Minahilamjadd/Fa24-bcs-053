@@ -1,0 +1,279 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f5;
+    color: #202020;
+}
+
+/* Navbar */
+
+header {
+    background-color: white;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.navbar {
+    max-width: 1200px;
+    min-height: 75px;
+    margin: auto;
+    padding: 0 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    text-decoration: none;
+    color: #202020;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #bd765c;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #bd765c;
+}
+
+/* Cart */
+
+.cart {
+    text-decoration: none;
+    color: #202020;
+    font-size: 23px;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+
+    background-color: #bd765c;
+    color: white;
+
+    font-size: 10px;
+    border-radius: 50%;
+    padding: 4px 6px;
+}
+
+/* Hamburger Menu */
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.hamburger span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background-color: #202020;
+    margin: 5px 0;
+    border-radius: 3px;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 45px 30px;
+}
+
+.intro {
+    margin-bottom: 35px;
+}
+
+.subtitle {
+    color: #bd765c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.intro h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.intro p:last-child {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Product Grid */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.product-image {
+    height: 190px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+    background-color: #e9e3dc;
+}
+
+.image2 {
+    background-color: #d9e0dc;
+}
+
+.image3 {
+    background-color: #e4d8d1;
+}
+
+.image4 {
+    background-color: #d8dce4;
+}
+
+.image5 {
+    background-color: #e7dfcc;
+}
+
+.image6 {
+    background-color: #d5deda;
+}
+
+.image7 {
+    background-color: #e3d6d2;
+}
+
+.image8 {
+    background-color: #d9dce0;
+}
+
+.product-info {
+    padding: 16px;
+}
+
+.product-info h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.product-info p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.product-info strong {
+    font-size: 14px;
+}
+
+/* Tablet Responsive Design */
+
+@media (max-width: 1023px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 767px) {
+
+    .navbar {
+        min-height: 65px;
+        padding: 0 18px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hamburger {
+        display: block;
+        order: 3;
+    }
+
+    .cart {
+        margin-left: auto;
+        margin-right: 22px;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+
+        background-color: white;
+        padding: 20px;
+
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+    .container {
+        padding: 30px 18px;
+    }
+
+    .intro h1 {
+        font-size: 30px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+}
