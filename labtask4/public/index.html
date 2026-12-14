@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 4 - Products</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 40px auto; padding: 0 18px; background: #f5f6f8; color: #222; }
+    h1 { color: #222; }
+    #status { color: #555; }
+    .product { background: white; padding: 16px; margin: 12px 0; border-radius: 8px; box-shadow: 0 1px 4px #00000018; }
+    .product h2 { margin: 0 0 8px; font-size: 19px; }
+    .product p { margin: 5px 0; }
+    .error { color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>Product List</h1>
+  <p id="status">Loading products...</p>
+  <div id="products"></div>
+
+  <script>
+    async function loadProducts() {
+      const status = document.getElementById("status");
+      const productsContainer = document.getElementById("products");
+
+      try {
+        const response = await fetch("/api/products");
+
+        if (!response.ok) {
+          throw new Error("HTTP error: " + response.status);
+        }
+
+        const products = await response.json();
+        status.textContent = products.length + " products loaded successfully.";
+        productsContainer.innerHTML = "";
+
+        products.forEach((product) => {
+          const card = document.createElement("div");
+          card.className = "product";
+
+          const name = document.createElement("h2");
+          name.textContent = product.name;
+
+          const price = document.createElement("p");
+          price.textContent = "Price: Rs. " + product.price.toLocaleString();
+
+          const category = document.createElement("p");
+          category.textContent = "Category: " + product.category;
+
+          card.appendChild(name);
+          card.appendChild(price);
+          card.appendChild(category);
+          productsContainer.appendChild(card);
+        });
+      } catch (error) {
+        status.textContent = "Could not load products. Make sure the server is running.";
+        status.className = "error";
+        console.error(error);
+      }
+    }
+
+    loadProducts();
+  </script>
+</body>
+</html>

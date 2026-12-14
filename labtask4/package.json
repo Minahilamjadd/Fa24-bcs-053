@@ -1,0 +1,12 @@
+{
+  "name": "lab-4-products-api",
+  "version": "1.0.0",
+  "description": "Minimal Express API and HTML fetch page for Web Technologies Lab 4",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
