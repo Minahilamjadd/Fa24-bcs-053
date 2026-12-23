@@ -1,0 +1,842 @@
+[
+  {
+    "id": "sale-1",
+    "name": "Johnny Collar Relaxed Polo",
+    "image": "images/polo.svg",
+    "section": "sale",
+    "price": 4999,
+    "discount": 50,
+    "salePrice": 2500,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "sale-2",
+    "name": "Graphic Boxy T-Shirt",
+    "image": "images/tshirt.svg",
+    "section": "sale",
+    "price": 2999,
+    "discount": 50,
+    "salePrice": 1500,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "sale-3",
+    "name": "Oxford Casual Shirt",
+    "image": "images/shirt.svg",
+    "section": "sale",
+    "price": 3999,
+    "discount": 50,
+    "salePrice": 2000,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "sale-4",
+    "name": "Zip Bomber Jacket",
+    "image": "images/jacket.svg",
+    "section": "sale",
+    "price": 7990,
+    "discount": 50,
+    "salePrice": 4000,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "sale-5",
+    "name": "Straight Fit Jeans",
+    "image": "images/jeans.svg",
+    "section": "sale",
+    "price": 4790,
+    "discount": 50,
+    "salePrice": 2400,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "sale-6",
+    "name": "Pleated Wide Trousers",
+    "image": "images/trousers.svg",
+    "section": "sale",
+    "price": 5990,
+    "discount": 50,
+    "salePrice": 3000,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "sale-7",
+    "name": "Knit Midi Dress",
+    "image": "images/dress.svg",
+    "section": "sale",
+    "price": 6490,
+    "discount": 50,
+    "salePrice": 3240,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "sale-8",
+    "name": "Belted Trench Coat",
+    "image": "images/coat.svg",
+    "section": "sale",
+    "price": 9990,
+    "discount": 50,
+    "salePrice": 5000,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "sale-9",
+    "name": "Relaxed Poplin Blouse",
+    "image": "images/shirt.svg",
+    "section": "sale",
+    "price": 3990,
+    "discount": 50,
+    "salePrice": 2000,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "sale-10",
+    "name": "Wide Leg Trousers",
+    "image": "images/trousers.svg",
+    "section": "sale",
+    "price": 5490,
+    "discount": 50,
+    "salePrice": 2740,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "sale-11",
+    "name": "Cable Knit Sweater",
+    "image": "images/sweater.svg",
+    "section": "sale",
+    "price": 5990,
+    "discount": 50,
+    "salePrice": 3000,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "sale-12",
+    "name": "Cropped Utility Jacket",
+    "image": "images/jacket.svg",
+    "section": "sale",
+    "price": 7490,
+    "discount": 50,
+    "salePrice": 3740,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "men-1",
+    "name": "Johnny Collar Relaxed Polo",
+    "image": "images/polo.svg",
+    "section": "men",
+    "price": 4999,
+    "discount": 50,
+    "salePrice": 2500,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "men-2",
+    "name": "Graphic Boxy T-Shirt",
+    "image": "images/tshirt.svg",
+    "section": "men",
+    "price": 2999,
+    "discount": 30,
+    "salePrice": 2100,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "men-3",
+    "name": "Oxford Casual Shirt",
+    "image": "images/shirt.svg",
+    "section": "men",
+    "price": 3999,
+    "discount": 30,
+    "salePrice": 2800,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "men-4",
+    "name": "Zip Bomber Jacket",
+    "image": "images/jacket.svg",
+    "section": "men",
+    "price": 7990,
+    "discount": 50,
+    "salePrice": 4000,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "men-5",
+    "name": "Straight Fit Jeans",
+    "image": "images/jeans.svg",
+    "section": "men",
+    "price": 4790,
+    "discount": 30,
+    "salePrice": 3350,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "men-6",
+    "name": "Pleated Wide Trousers",
+    "image": "images/trousers.svg",
+    "section": "men",
+    "price": 5990,
+    "discount": 30,
+    "salePrice": 4190,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "men-7",
+    "name": "Essential Hoodie",
+    "image": "images/hoodie.svg",
+    "section": "men",
+    "price": 4990,
+    "discount": 50,
+    "salePrice": 2500,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "men-8",
+    "name": "Ribbed Knit Sweater",
+    "image": "images/sweater.svg",
+    "section": "men",
+    "price": 5490,
+    "discount": 30,
+    "salePrice": 3840,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "men-9",
+    "name": "Low-Top Court Sneakers",
+    "image": "images/sneakers.svg",
+    "section": "men",
+    "price": 6990,
+    "discount": 30,
+    "salePrice": 4890,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "men-10",
+    "name": "Tortoise Sunglasses",
+    "image": "images/sunglasses.svg",
+    "section": "men",
+    "price": 2490,
+    "discount": 50,
+    "salePrice": 1240,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "men-11",
+    "name": "Textured Zip Polo",
+    "image": "images/polo.svg",
+    "section": "men",
+    "price": 4499,
+    "discount": 30,
+    "salePrice": 3150,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "men-12",
+    "name": "Washed Logo Tee",
+    "image": "images/tshirt.svg",
+    "section": "men",
+    "price": 2499,
+    "discount": 30,
+    "salePrice": 1750,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "women-1",
+    "name": "Knit Midi Dress",
+    "image": "images/dress.svg",
+    "section": "women",
+    "price": 6490,
+    "discount": 50,
+    "salePrice": 3240,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "women-2",
+    "name": "Belted Trench Coat",
+    "image": "images/coat.svg",
+    "section": "women",
+    "price": 9990,
+    "discount": 30,
+    "salePrice": 6990,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "women-3",
+    "name": "Relaxed Poplin Blouse",
+    "image": "images/shirt.svg",
+    "section": "women",
+    "price": 3990,
+    "discount": 30,
+    "salePrice": 2790,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "women-4",
+    "name": "Wide Leg Trousers",
+    "image": "images/trousers.svg",
+    "section": "women",
+    "price": 5490,
+    "discount": 50,
+    "salePrice": 2740,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "women-5",
+    "name": "Cable Knit Sweater",
+    "image": "images/sweater.svg",
+    "section": "women",
+    "price": 5990,
+    "discount": 30,
+    "salePrice": 4190,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "women-6",
+    "name": "Cropped Utility Jacket",
+    "image": "images/jacket.svg",
+    "section": "women",
+    "price": 7490,
+    "discount": 30,
+    "salePrice": 5240,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "women-7",
+    "name": "Oversized Hoodie",
+    "image": "images/hoodie.svg",
+    "section": "women",
+    "price": 4990,
+    "discount": 50,
+    "salePrice": 2500,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "women-8",
+    "name": "High-Rise Straight Jeans",
+    "image": "images/jeans.svg",
+    "section": "women",
+    "price": 4990,
+    "discount": 30,
+    "salePrice": 3490,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "women-9",
+    "name": "Fitted Rib Tee",
+    "image": "images/tshirt.svg",
+    "section": "women",
+    "price": 1990,
+    "discount": 30,
+    "salePrice": 1390,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "women-10",
+    "name": "Satin Slip Dress",
+    "image": "images/dress.svg",
+    "section": "women",
+    "price": 6990,
+    "discount": 50,
+    "salePrice": 3500,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "women-11",
+    "name": "Cat-Eye Sunglasses",
+    "image": "images/sunglasses.svg",
+    "section": "women",
+    "price": 2490,
+    "discount": 30,
+    "salePrice": 1740,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "women-12",
+    "name": "Wool Blend Coat",
+    "image": "images/coat.svg",
+    "section": "women",
+    "price": 11990,
+    "discount": 30,
+    "salePrice": 8390,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "kids-1",
+    "name": "Boys Graphic Tee",
+    "image": "images/tshirt.svg",
+    "section": "kids",
+    "price": 1990,
+    "discount": 50,
+    "salePrice": 1000,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "kids-2",
+    "name": "Boys Zip Hoodie",
+    "image": "images/hoodie.svg",
+    "section": "kids",
+    "price": 3490,
+    "discount": 30,
+    "salePrice": 2440,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "kids-3",
+    "name": "Boys Denim Jeans",
+    "image": "images/jeans.svg",
+    "section": "kids",
+    "price": 3290,
+    "discount": 30,
+    "salePrice": 2300,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "kids-4",
+    "name": "Boys Pique Polo",
+    "image": "images/polo.svg",
+    "section": "kids",
+    "price": 2290,
+    "discount": 50,
+    "salePrice": 1140,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "kids-5",
+    "name": "Girls Smock Dress",
+    "image": "images/dress.svg",
+    "section": "kids",
+    "price": 3990,
+    "discount": 30,
+    "salePrice": 2790,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "kids-6",
+    "name": "Girls Knit Sweater",
+    "image": "images/sweater.svg",
+    "section": "kids",
+    "price": 3290,
+    "discount": 30,
+    "salePrice": 2300,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "kids-7",
+    "name": "Kids Puffer Jacket",
+    "image": "images/jacket.svg",
+    "section": "kids",
+    "price": 5490,
+    "discount": 50,
+    "salePrice": 2740,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "kids-8",
+    "name": "Boys Check Shirt",
+    "image": "images/shirt.svg",
+    "section": "kids",
+    "price": 2790,
+    "discount": 30,
+    "salePrice": 1950,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "kids-9",
+    "name": "Kids Jogger Pants",
+    "image": "images/trousers.svg",
+    "section": "kids",
+    "price": 2490,
+    "discount": 30,
+    "salePrice": 1740,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "kids-10",
+    "name": "Girls Duffle Coat",
+    "image": "images/coat.svg",
+    "section": "kids",
+    "price": 5990,
+    "discount": 50,
+    "salePrice": 3000,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "kids-11",
+    "name": "Girls Ruffle Top",
+    "image": "images/tshirt.svg",
+    "section": "kids",
+    "price": 1790,
+    "discount": 30,
+    "salePrice": 1250,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "kids-12",
+    "name": "Kids Canvas Sneakers",
+    "image": "images/sneakers.svg",
+    "section": "kids",
+    "price": 3490,
+    "discount": 30,
+    "salePrice": 2440,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "accessories-1",
+    "name": "Tortoise Sunglasses",
+    "image": "images/sunglasses.svg",
+    "section": "accessories",
+    "price": 2490,
+    "discount": 50,
+    "salePrice": 1240,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "accessories-2",
+    "name": "Leather Belt",
+    "image": "images/belt.svg",
+    "section": "accessories",
+    "price": 1990,
+    "discount": 30,
+    "salePrice": 1390,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  },
+  {
+    "id": "accessories-3",
+    "name": "Bifold Wallet",
+    "image": "images/wallet.svg",
+    "section": "accessories",
+    "price": 2290,
+    "discount": 30,
+    "salePrice": 1600,
+    "colors": [
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068"
+    ]
+  },
+  {
+    "id": "accessories-4",
+    "name": "Eau de Parfum 50ml",
+    "image": "images/fragrance.svg",
+    "section": "accessories",
+    "price": 3490,
+    "discount": 50,
+    "salePrice": 1740,
+    "colors": [
+      "#d9c3bc",
+      "#5d6b5a",
+      "#3c5068",
+      "#222"
+    ]
+  },
+  {
+    "id": "accessories-5",
+    "name": "Wool Scarf",
+    "image": "images/scarf.svg",
+    "section": "accessories",
+    "price": 1790,
+    "discount": 30,
+    "salePrice": 1250,
+    "colors": [
+      "#5d6b5a",
+      "#3c5068",
+      "#222",
+      "#f3efe6"
+    ]
+  },
+  {
+    "id": "accessories-6",
+    "name": "Aviator Sunglasses",
+    "image": "images/sunglasses.svg",
+    "section": "accessories",
+    "price": 2790,
+    "discount": 30,
+    "salePrice": 1950,
+    "colors": [
+      "#3c5068",
+      "#222",
+      "#f3efe6",
+      "#4a3f3c"
+    ]
+  },
+  {
+    "id": "accessories-7",
+    "name": "Reversible Belt",
+    "image": "images/belt.svg",
+    "section": "accessories",
+    "price": 2190,
+    "discount": 50,
+    "salePrice": 1100,
+    "colors": [
+      "#222",
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc"
+    ]
+  },
+  {
+    "id": "accessories-8",
+    "name": "Card Holder",
+    "image": "images/wallet.svg",
+    "section": "accessories",
+    "price": 1490,
+    "discount": 30,
+    "salePrice": 1040,
+    "colors": [
+      "#f3efe6",
+      "#4a3f3c",
+      "#d9c3bc",
+      "#5d6b5a"
+    ]
+  }
+]
