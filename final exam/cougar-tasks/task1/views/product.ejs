@@ -1,0 +1,102 @@
+<%- include('partials/header') %>
+<main class="container-xl py-4">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="/" class="text-dark">Home</a></li>
+      <li class="breadcrumb-item"><a href="/#men" class="text-dark">Men</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Jackets</li>
+    </ol>
+  </nav>
+
+  <div class="row g-4 g-lg-5">
+    <!-- Gallery -->
+    <div class="col-12 col-md-6">
+      <div class="pd-main mb-3"><img src="/images/jacket.svg" alt="Zip Bomber Jacket"></div>
+      <div class="row row-cols-4 g-2 pd-thumbs">
+        <div class="col"><img src="/images/jacket.svg" alt="Front view"></div>
+        <div class="col"><img src="/images/hoodie.svg" alt="Side view"></div>
+        <div class="col"><img src="/images/coat.svg" alt="Back view"></div>
+        <div class="col"><img src="/images/sweater.svg" alt="Detail view"></div>
+      </div>
+    </div>
+
+    <!-- Details -->
+    <div class="col-12 col-md-6">
+      <p class="text-muted small text-uppercase mb-1">Men / Jackets</p>
+      <h1 class="pd-title">Zip Bomber Jacket</h1>
+      <p class="pd-price mb-3">PKR 7,990</p>
+      <p class="text-muted">A lightweight zip-front bomber with a ribbed collar, elasticated hem and cuffs, and two side pockets. Cut from a soft cotton-blend shell for easy layering through the fall and winter season.</p>
+      <ul class="text-muted small">
+        <li>Regular fit</li>
+        <li>Cotton-blend, water-resistant finish</li>
+        <li>Machine wash cold</li>
+      </ul>
+
+      <div class="mb-4">
+        <div class="small fw-bold text-uppercase mb-2">Size</div>
+        <div class="size-options d-flex flex-wrap gap-2">
+          <button class="btn btn-outline-dark" type="button">S</button>
+          <button class="btn btn-outline-dark active" type="button">M</button>
+          <button class="btn btn-outline-dark" type="button">L</button>
+          <button class="btn btn-outline-dark" type="button">XL</button>
+        </div>
+      </div>
+
+      <div class="row g-3 align-items-end">
+        <div class="col-5 col-sm-4">
+          <label for="qty" class="small fw-bold text-uppercase mb-2 d-block">Quantity</label>
+          <div class="input-group qty-group">
+            <button class="btn btn-outline-dark" type="button" aria-label="Decrease quantity">&minus;</button>
+            <input id="qty" type="number" class="form-control" value="1" min="1">
+            <button class="btn btn-outline-dark" type="button" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+        <div class="col-7 col-sm-8">
+          <button class="btn btn-cart w-100 py-3" type="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <hr class="my-4">
+      <p class="small text-muted mb-1"><i class="bi bi-truck me-2"></i>Free shipping on all prepaid orders</p>
+      <p class="small text-muted"><i class="bi bi-arrow-repeat me-2"></i>Easy 7-day returns &amp; exchange</p>
+    </div>
+  </div>
+
+  <!-- Related -->
+  <h2 class="section-title">You May Also Like</h2>
+  <div class="row row-cols-2 row-cols-md-4 g-3">
+      <div class="col">
+        <article class="product-card h-100 d-flex flex-column">
+          <a class="thumb" href="/products/1"><img src="/images/hoodie.svg" alt="Essential Pullover Hoodie" loading="lazy"></a>
+          <h3 class="name"><a href="/products/1">Essential Pullover Hoodie</a></h3>
+          <div class="price mb-3">PKR 4,990</div>
+          <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+        </article>
+      </div>
+      <div class="col">
+        <article class="product-card h-100 d-flex flex-column">
+          <a class="thumb" href="/products/1"><span class="badge-sale">SALE</span><img src="/images/polo.svg" alt="Classic Pique Polo" loading="lazy"></a>
+          <h3 class="name"><a href="/products/1">Classic Pique Polo</a></h3>
+          <div class="price mb-3"><del>PKR 2,990</del><span class="now">PKR 1,990</span></div>
+          <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+        </article>
+      </div>
+      <div class="col">
+        <article class="product-card h-100 d-flex flex-column">
+          <a class="thumb" href="/products/1"><img src="/images/trousers.svg" alt="Pleated Wide Trousers" loading="lazy"></a>
+          <h3 class="name"><a href="/products/1">Pleated Wide Trousers</a></h3>
+          <div class="price mb-3">PKR 5,990</div>
+          <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+        </article>
+      </div>
+      <div class="col">
+        <article class="product-card h-100 d-flex flex-column">
+          <a class="thumb" href="/products/1"><img src="/images/shirt.svg" alt="Oxford Button-Down Shirt" loading="lazy"></a>
+          <h3 class="name"><a href="/products/1">Oxford Button-Down Shirt</a></h3>
+          <div class="price mb-3">PKR 3,990</div>
+          <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+        </article>
+      </div>
+  </div>
+</main>
+<%- include('partials/footer') %>
