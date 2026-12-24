@@ -1,0 +1,19 @@
+<%- include('partials/header') %>
+<main>
+  <%- include('partials/landing') %>
+
+  <div class="container-fluid px-3 px-lg-4" id="products">
+    <h2 class="page-heading">Featured Items</h2>
+
+    <% if (products.length === 0) { %>
+      <p class="empty-msg">No products available</p>
+    <% } else { %>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4">
+        <% products.forEach((product) => { %>
+          <%- include('partials/product-card', { product: product }) %>
+        <% }) %>
+      </div>
+    <% } %>
+  </div>
+</main>
+<%- include('partials/footer') %>

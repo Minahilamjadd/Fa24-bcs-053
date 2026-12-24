@@ -1,0 +1,592 @@
+<%- include('partials/header') %>
+<main>
+  <!-- LANDING: full-screen animation only (no scrolling). Click a slide or a link to open an item page. -->
+  <section class="landing" aria-label="Featured collections">
+    <a class="slide s1" href="#men" aria-label="Shop Men" style="background-image:url('/images/hero-men.svg')">
+      <span class="caption caption-right"><b>THE NEW<br>SEASON</b><small>FALL WINTER'26</small></span>
+    </a>
+    <a class="slide s2" href="#women" aria-label="Shop Women" style="background-image:url('/images/hero-women.svg')">
+      <span class="caption caption-left"><b>NEW IN<br>WOMEN</b><small>FALL WINTER'26</small></span>
+    </a>
+    <a class="slide s3" href="#kids" aria-label="Shop Kids" style="background-image:url('/images/hero-kids.svg')">
+      <span class="caption caption-left"><b class="gold">LITTLE AUTUMN</b><small>NEW ARRIVALS</small></span>
+    </a>
+    <nav class="hero-tabs">
+      <a class="t1" href="#men">Men</a><a class="t2" href="#women">Women</a><a class="t3" href="#kids">Kids</a>
+    </nav>
+  </section>
+
+  <!-- ITEM PAGES: only the one matching the URL #hash is shown (CSS :target, no JavaScript) -->
+  <div class="listings">
+    <section class="listing" id="sale" aria-label="Season End Sale">
+      
+      <div class="container-fluid px-3 px-lg-4">
+        
+        <h2 class="page-heading">Season End Sale</h2>
+        <div class="list-bar">
+          <div class="list-tabs"><a href="#sale" class="active">All</a><a href="#men" class="">Men</a><a href="#women" class="">Women</a><a href="#kids" class="">Boys</a><a href="#kids" class="">Girls</a></div>
+          <div class="list-tools"><span>Products (12)</span><span class="views">View <a class="active">1</a><a>2</a><a>3</a></span><span>Filters</span></div>
+        </div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4">
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/polo.svg" alt="Johnny Collar Relaxed Polo" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Johnny Collar Relaxed Polo</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 4,999</del><span class="off-badge">-50% RS. 2,500</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/tshirt.svg" alt="Graphic Boxy T-Shirt" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Graphic Boxy T-Shirt</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,999</del><span class="off-badge">-50% RS. 1,500</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/shirt.svg" alt="Oxford Casual Shirt" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Oxford Casual Shirt</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,999</del><span class="off-badge">-50% RS. 2,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jacket.svg" alt="Zip Bomber Jacket" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Zip Bomber Jacket</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 7,990</del><span class="off-badge">-50% RS. 4,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jeans.svg" alt="Straight Fit Jeans" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Straight Fit Jeans</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 4,790</del><span class="off-badge">-50% RS. 2,400</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/trousers.svg" alt="Pleated Wide Trousers" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Pleated Wide Trousers</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,990</del><span class="off-badge">-50% RS. 3,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/dress.svg" alt="Knit Midi Dress" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Knit Midi Dress</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 6,490</del><span class="off-badge">-50% RS. 3,240</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/coat.svg" alt="Belted Trench Coat" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Belted Trench Coat</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 9,990</del><span class="off-badge">-50% RS. 5,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/shirt.svg" alt="Relaxed Poplin Blouse" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Relaxed Poplin Blouse</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,990</del><span class="off-badge">-50% RS. 2,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/trousers.svg" alt="Wide Leg Trousers" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Wide Leg Trousers</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,490</del><span class="off-badge">-50% RS. 2,740</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sweater.svg" alt="Cable Knit Sweater" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Cable Knit Sweater</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,990</del><span class="off-badge">-50% RS. 3,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jacket.svg" alt="Cropped Utility Jacket" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Cropped Utility Jacket</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 7,490</del><span class="off-badge">-50% RS. 3,740</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+    <section class="listing" id="men" aria-label="Men">
+      <div class="row g-0 mt-3"><div class="col-12 col-md-6 collection-banner"><img src="/images/hero-men.svg" alt="Resonate"></div><div class="col-12 col-md-6 collection-banner"><img src="/images/hero-kids.svg" alt="A Summer Story"></div></div>
+      <div class="container-fluid px-3 px-lg-4">
+        <h2 class="page-heading">Shop by Category</h2><div class="cat-strip"><a href="#men"><img src="/images/polo.svg" alt="Polo">Polo</a><a href="#men"><img src="/images/tshirt.svg" alt="T-Shirt">T-Shirt</a><a href="#men"><img src="/images/shirt.svg" alt="Shirts">Shirts</a><a href="#men"><img src="/images/tshirt.svg" alt="Tank Tops">Tank Tops</a><a href="#men"><img src="/images/jeans.svg" alt="Jeans">Jeans</a><a href="#men"><img src="/images/trousers.svg" alt="Trousers">Trousers</a></div>
+        <h2 class="page-heading">Featured Items</h2>
+        <div class="list-bar">
+          <div class="list-tabs"><a href="#sale" class="">All</a><a href="#men" class="active">Men</a><a href="#women" class="">Women</a><a href="#kids" class="">Boys</a><a href="#kids" class="">Girls</a></div>
+          <div class="list-tools"><span>Products (12)</span><span class="views">View <a class="active">1</a><a>2</a><a>3</a></span><span>Filters</span></div>
+        </div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4">
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/polo.svg" alt="Johnny Collar Relaxed Polo" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Johnny Collar Relaxed Polo</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 4,999</del><span class="off-badge">-50% RS. 2,500</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/tshirt.svg" alt="Graphic Boxy T-Shirt" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Graphic Boxy T-Shirt</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,999</del><span class="off-badge">-30% RS. 2,100</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/shirt.svg" alt="Oxford Casual Shirt" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Oxford Casual Shirt</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,999</del><span class="off-badge">-30% RS. 2,800</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jacket.svg" alt="Zip Bomber Jacket" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Zip Bomber Jacket</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 7,990</del><span class="off-badge">-50% RS. 4,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jeans.svg" alt="Straight Fit Jeans" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Straight Fit Jeans</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 4,790</del><span class="off-badge">-30% RS. 3,350</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/trousers.svg" alt="Pleated Wide Trousers" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Pleated Wide Trousers</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,990</del><span class="off-badge">-30% RS. 4,190</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/hoodie.svg" alt="Essential Hoodie" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Essential Hoodie</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 4,990</del><span class="off-badge">-50% RS. 2,500</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sweater.svg" alt="Ribbed Knit Sweater" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Ribbed Knit Sweater</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,490</del><span class="off-badge">-30% RS. 3,840</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sneakers.svg" alt="Low-Top Court Sneakers" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Low-Top Court Sneakers</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 6,990</del><span class="off-badge">-30% RS. 4,890</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sunglasses.svg" alt="Tortoise Sunglasses" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Tortoise Sunglasses</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,490</del><span class="off-badge">-50% RS. 1,240</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/polo.svg" alt="Textured Zip Polo" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Textured Zip Polo</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 4,499</del><span class="off-badge">-30% RS. 3,150</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/tshirt.svg" alt="Washed Logo Tee" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Washed Logo Tee</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,499</del><span class="off-badge">-30% RS. 1,750</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+    <section class="listing" id="women" aria-label="Women">
+      <div class="row g-0 mt-3"><div class="col-12 col-md-6 collection-banner"><img src="/images/hero-women.svg" alt="Code by Cougar"></div><div class="col-12 col-md-6 collection-banner"><img src="/images/hero-kids.svg" alt="The New Season"></div></div>
+      <div class="container-fluid px-3 px-lg-4">
+        <h2 class="page-heading">Shop by Category</h2><div class="cat-strip"><a href="#women"><img src="/images/polo.svg" alt="Polo">Polo</a><a href="#women"><img src="/images/tshirt.svg" alt="T-Shirt">T-Shirt</a><a href="#women"><img src="/images/shirt.svg" alt="Shirts">Shirts</a><a href="#women"><img src="/images/tshirt.svg" alt="Tank Tops">Tank Tops</a><a href="#women"><img src="/images/jeans.svg" alt="Jeans">Jeans</a><a href="#women"><img src="/images/trousers.svg" alt="Trousers">Trousers</a></div>
+        <h2 class="page-heading">Featured Items</h2>
+        <div class="list-bar">
+          <div class="list-tabs"><a href="#sale" class="">All</a><a href="#men" class="">Men</a><a href="#women" class="active">Women</a><a href="#kids" class="">Boys</a><a href="#kids" class="">Girls</a></div>
+          <div class="list-tools"><span>Products (12)</span><span class="views">View <a class="active">1</a><a>2</a><a>3</a></span><span>Filters</span></div>
+        </div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4">
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/dress.svg" alt="Knit Midi Dress" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Knit Midi Dress</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 6,490</del><span class="off-badge">-50% RS. 3,240</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/coat.svg" alt="Belted Trench Coat" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Belted Trench Coat</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 9,990</del><span class="off-badge">-30% RS. 6,990</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/shirt.svg" alt="Relaxed Poplin Blouse" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Relaxed Poplin Blouse</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,990</del><span class="off-badge">-30% RS. 2,790</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/trousers.svg" alt="Wide Leg Trousers" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Wide Leg Trousers</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,490</del><span class="off-badge">-50% RS. 2,740</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sweater.svg" alt="Cable Knit Sweater" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Cable Knit Sweater</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,990</del><span class="off-badge">-30% RS. 4,190</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jacket.svg" alt="Cropped Utility Jacket" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Cropped Utility Jacket</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 7,490</del><span class="off-badge">-30% RS. 5,240</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/hoodie.svg" alt="Oversized Hoodie" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Oversized Hoodie</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 4,990</del><span class="off-badge">-50% RS. 2,500</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jeans.svg" alt="High-Rise Straight Jeans" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">High-Rise Straight Jeans</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 4,990</del><span class="off-badge">-30% RS. 3,490</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/tshirt.svg" alt="Fitted Rib Tee" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Fitted Rib Tee</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 1,990</del><span class="off-badge">-30% RS. 1,390</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/dress.svg" alt="Satin Slip Dress" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Satin Slip Dress</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 6,990</del><span class="off-badge">-50% RS. 3,500</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sunglasses.svg" alt="Cat-Eye Sunglasses" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Cat-Eye Sunglasses</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,490</del><span class="off-badge">-30% RS. 1,740</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/coat.svg" alt="Wool Blend Coat" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Wool Blend Coat</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 11,990</del><span class="off-badge">-30% RS. 8,390</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+    <section class="listing" id="kids" aria-label="Kids">
+      
+      <div class="container-fluid px-3 px-lg-4">
+        
+        <h2 class="page-heading">Kids</h2>
+        <div class="list-bar">
+          <div class="list-tabs"><a href="#sale" class="">All</a><a href="#men" class="">Men</a><a href="#women" class="">Women</a><a href="#kids" class="active">Boys</a><a href="#kids" class="">Girls</a></div>
+          <div class="list-tools"><span>Products (12)</span><span class="views">View <a class="active">1</a><a>2</a><a>3</a></span><span>Filters</span></div>
+        </div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4">
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/tshirt.svg" alt="Boys Graphic Tee" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Boys Graphic Tee</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 1,990</del><span class="off-badge">-50% RS. 1,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/hoodie.svg" alt="Boys Zip Hoodie" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Boys Zip Hoodie</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,490</del><span class="off-badge">-30% RS. 2,440</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jeans.svg" alt="Boys Denim Jeans" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Boys Denim Jeans</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,290</del><span class="off-badge">-30% RS. 2,300</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/polo.svg" alt="Boys Pique Polo" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Boys Pique Polo</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,290</del><span class="off-badge">-50% RS. 1,140</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/dress.svg" alt="Girls Smock Dress" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Girls Smock Dress</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,990</del><span class="off-badge">-30% RS. 2,790</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sweater.svg" alt="Girls Knit Sweater" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Girls Knit Sweater</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,290</del><span class="off-badge">-30% RS. 2,300</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/jacket.svg" alt="Kids Puffer Jacket" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Kids Puffer Jacket</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,490</del><span class="off-badge">-50% RS. 2,740</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/shirt.svg" alt="Boys Check Shirt" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Boys Check Shirt</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,790</del><span class="off-badge">-30% RS. 1,950</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/trousers.svg" alt="Kids Jogger Pants" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Kids Jogger Pants</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,490</del><span class="off-badge">-30% RS. 1,740</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/coat.svg" alt="Girls Duffle Coat" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Girls Duffle Coat</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 5,990</del><span class="off-badge">-50% RS. 3,000</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/tshirt.svg" alt="Girls Ruffle Top" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Girls Ruffle Top</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 1,790</del><span class="off-badge">-30% RS. 1,250</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sneakers.svg" alt="Kids Canvas Sneakers" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Kids Canvas Sneakers</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,490</del><span class="off-badge">-30% RS. 2,440</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+    <section class="listing" id="accessories" aria-label="Accessories">
+      
+      <div class="container-fluid px-3 px-lg-4">
+        
+        <h2 class="page-heading">Accessories</h2>
+        <div class="list-bar">
+          <div class="list-tabs"><a href="#sale" class="active">All</a><a href="#men" class="">Men</a><a href="#women" class="">Women</a><a href="#kids" class="">Boys</a><a href="#kids" class="">Girls</a></div>
+          <div class="list-tools"><span>Products (8)</span><span class="views">View <a class="active">1</a><a>2</a><a>3</a></span><span>Filters</span></div>
+        </div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4">
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sunglasses.svg" alt="Tortoise Sunglasses" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Tortoise Sunglasses</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,490</del><span class="off-badge">-50% RS. 1,240</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/belt.svg" alt="Leather Belt" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Leather Belt</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 1,990</del><span class="off-badge">-30% RS. 1,390</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/wallet.svg" alt="Bifold Wallet" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Bifold Wallet</a><span class="swatches"><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,290</del><span class="off-badge">-30% RS. 1,600</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/fragrance.svg" alt="Eau de Parfum 50ml" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Eau de Parfum 50ml</a><span class="swatches"><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 3,490</del><span class="off-badge">-50% RS. 1,740</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/scarf.svg" alt="Wool Scarf" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Wool Scarf</a><span class="swatches"><span style="background:#5d6b5a"></span><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 1,790</del><span class="off-badge">-30% RS. 1,250</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/sunglasses.svg" alt="Aviator Sunglasses" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Aviator Sunglasses</a><span class="swatches"><span style="background:#3c5068"></span><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,790</del><span class="off-badge">-30% RS. 1,950</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/belt.svg" alt="Reversible Belt" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Reversible Belt</a><span class="swatches"><span style="background:#222"></span><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 2,190</del><span class="off-badge">-50% RS. 1,100</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        <div class="col">
+          <article class="product-card listing-card h-100 d-flex flex-column">
+            <a class="thumb" href="/products/1"><div class="bars"><i></i><i></i><i></i><i></i></div><img src="/images/wallet.svg" alt="Card Holder" loading="lazy"></a>
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <div class="meta"><h3 class="name"><a href="/products/1">Card Holder</a><span class="swatches"><span style="background:#f3efe6"></span><span style="background:#4a3f3c"></span><span style="background:#d9c3bc"></span><span style="background:#5d6b5a"></span></span></h3><i class="bi bi-bookmark"></i></div>
+            <div class="price-row"><del>Rs. 1,490</del><span class="off-badge">-30% RS. 1,040</span></div>
+            <button class="btn btn-cart mt-auto w-100" type="button">Add to Cart</button>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<%- include('partials/footer') %>
